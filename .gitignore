@@ -1,0 +1,35 @@
+build/bin
+node_modules
+frontend/dist
+
+# Editor/IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Node
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vite dev cache
+frontend/.vite/
+
+# Environment
+.env
+.env.*
+
+# OS
+.cache/
+
+# Go build
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+coverage.out
+
+# Wails build artifacts
+build/
